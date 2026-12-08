@@ -1,0 +1,25 @@
+name: camofox-files
+repo: https://github.com/Adridot/hermes-camofox-files
+sha: 3edea8271bbaf26368ada0ea60b2a71d289581e9
+description: 'File upload and download for the official Camofox browser plugin: browser_upload_file attaches
+  a file from the Hermes cache to a form on the current Camofox tab, browser_get_downloads saves what the tab
+  downloaded, or the PDF it displays, into cache/documents. Needs the camofox plugin and camofox-browser
+  1.19.0 or later; upload is offered only once browser.camofox.uploads_dir is set. Disclosure: talks only to
+  the Camofox server at CAMOFOX_URL, through the camofox plugin''s client. Reads upload sources only from
+  Hermes cache folders or uploads_dir (other paths, symlinks included, are refused); writes a copy of each
+  uploaded file under uploads_dir (deleted after 24 h) and the downloads under cache/documents, never
+  overwriting. Runs on the camofox plugin''s tab session through its internal helpers (tested with camofox
+  1.2.1).'
+maintainer: Adridot
+tier: community
+category: web
+requires_hermes: ">=0.23.6"
+version: "0.1.0"
+docs_url: https://github.com/Adridot/hermes-camofox-files#readme
+capabilities:
+  provides_tools:
+  - browser_upload_file
+  - browser_get_downloads
+  provides_hooks: []
+  provides_middleware: []
+  requires_env: []
